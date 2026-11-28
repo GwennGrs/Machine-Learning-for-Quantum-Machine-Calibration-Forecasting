@@ -1,6 +1,6 @@
 # Machine Learning for Quantum Machine Calibration Forecasting
 
-> Master's Research Project — M1 Data Science  
+> Master's Research Project : M1 Data Science  
 > University of Lille / Centrale Lille / IMT Nord Europe  
 > Supervisor: Dr. Zakaria Abdelmoiz DAHI (INRIA Bonus)
 
