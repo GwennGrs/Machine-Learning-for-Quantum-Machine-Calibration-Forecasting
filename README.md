@@ -106,7 +106,7 @@ Most models achieve **R² > 0.9** on stable features (T1, T2, gate errors), but 
 
 ### Daily data (median per day)
 
-All models struggle — R² is often negative, close to or worse than predicting the mean. Likely caused by insufficient data volume and over-smoothing via repeated medians.
+All models struggle, R² is often negative, close to or worse than predicting the mean. Likely caused by insufficient data volume and over-smoothing via repeated medians.
 However, NeuralProphet exhibits better performance than other models with MAE $\approx$ 0.2
 
 ### Key findings
