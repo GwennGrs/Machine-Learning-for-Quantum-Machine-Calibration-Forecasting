@@ -150,9 +150,9 @@ To run the scraper, set your IBM Quantum API key in the collecte_extract_jsonl.p
 
 ## Future Work
 
-- **Qubit-wise modeling** — study individual qubit behavior instead of backend-level medians
-- **Dataset expansion** — more data to improve daily forecasting
-- **Multi-provider extension** — generalize to IQM and Quantum Inspire once metric standardization is resolved
+- **Qubit-wise modeling:** study individual qubit behavior instead of backend-level medians
+- **Dataset expansion:** more data to improve daily forecasting
+- **Multi-provider extension:** generalize to IQM and Quantum Inspire once metric standardization is resolved
 ---
 
 ## Main References
